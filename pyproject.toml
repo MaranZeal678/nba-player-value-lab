@@ -1,0 +1,8 @@
+[project]
+name = "nba-player-value-lab"
+version = "0.1.0"
+description = "Small NBA player value ranking CLI"
+requires-python = ">=3.9"
+
+[project.scripts]
+nba-player-value-lab = "nba_value_lab.__main__:main"
